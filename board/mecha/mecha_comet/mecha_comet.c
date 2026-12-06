@@ -386,7 +386,7 @@ int show_boot_logo(void)
 		printf("Display: boot logo");
 		run_command("mmc dev 2", 0);
 		run_command("mmc rescan", 0);
-		run_command("load mmc 2 ${loadaddr} splash/logo.bmp", 0);
+		run_command("load mmc 2:2 ${loadaddr} splash/logo.bmp", 0);
 		run_command("bmp display ${loadaddr}", 0);
 }
 
@@ -399,22 +399,22 @@ int show_low_battery_logo(void)
 
 		for (i=0;i<4;i++) 
 		{
-		run_command("load mmc 2 ${loadaddr} splash/low-bat1.bmp", 0);
+		run_command("load mmc 2:2 ${loadaddr} splash/low-bat1.bmp", 0);
 		run_command("bmp display ${loadaddr}", 0);
 		mdelay(300);
-		run_command("load mmc 2 ${loadaddr} splash/low-bat2.bmp", 0);
+		run_command("load mmc 2:2 ${loadaddr} splash/low-bat2.bmp", 0);
 		run_command("bmp display ${loadaddr}", 0);
 		mdelay(300);
-		run_command("load mmc 2 ${loadaddr} splash/low-bat3.bmp", 0);
+		run_command("load mmc 2:2 ${loadaddr} splash/low-bat3.bmp", 0);
 		run_command("bmp display ${loadaddr}", 0);
 		mdelay(300);
-		run_command("load mmc 2 ${loadaddr} splash/low-bat4.bmp", 0);
+		run_command("load mmc 2:2 ${loadaddr} splash/low-bat4.bmp", 0);
 		run_command("bmp display ${loadaddr}", 0);
 		mdelay(300);
-		run_command("load mmc 2 ${loadaddr} splash/low-bat5.bmp", 0);
+		run_command("load mmc 2:2 ${loadaddr} splash/low-bat5.bmp", 0);
 		run_command("bmp display ${loadaddr}", 0);
 		mdelay(300);
-		run_command("load mmc 2 ${loadaddr} splash/low-bat6.bmp", 0);
+		run_command("load mmc 2:2 ${loadaddr} splash/low-bat6.bmp", 0);
 		run_command("bmp display ${loadaddr}", 0); 
 		mdelay(300);
 		}

@@ -106,7 +106,7 @@
 	"bsp_script=boot.scr\0" \
 	"image=Image\0" \
 	"splashimage=0x50000000\0" \
-	"splashdevpart=2:1\0" \
+	"splashdevpart=2:2\0" \
 	"splashfile=logo.bmp\0" \
 	"splashsource=mmc_fs\0" \
 	"rootfs_part=/dev/mmcblk2p2\0" \
