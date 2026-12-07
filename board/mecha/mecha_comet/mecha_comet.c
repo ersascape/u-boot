@@ -473,6 +473,10 @@ int board_late_init(void)
 
 		}
 	}
+	else {
+		/* A missing fuel gauge must not prevent the normal boot logo. */
+		show_boot_logo();
+	}
 
 
 	if (IS_ENABLED(CONFIG_ENV_VARS_UBOOT_RUNTIME_CONFIG)) {
